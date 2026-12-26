@@ -8,7 +8,7 @@ import Moments from "./pages/Moments";
 import CorporateClients from "./pages/CorporateClients";
 
 import OnlineWorkshops from "./pages/OnlineWorkshops";
-import OnlineWorkshop from "./pages/OnlineWorkshop";
+// import OnlineWorkshop from "./pages/OnlineWorkshop";
 
 const router = createBrowserRouter([
   {
@@ -50,22 +50,22 @@ const router = createBrowserRouter([
       { path: "*", element: <>Not found</> },
     ],
   },
-  {
-    path: "/online-workshop",
-    element: <OnlineWorkshop />,
-  },
-  {
-    path: "/onlineworkshop",
-    element: <OnlineWorkshop />,
-  },
-  {
-    path: "/offline-workshop",
-    element: <Navigate to="/online-workshop" replace />,
-  },
-  {
-    path: "/offlineworkshop",
-    element: <Navigate to="/onlineworkshop" replace />,
-  },
+  // {
+  //   path: "/online-workshop",
+  //   element: <OnlineWorkshop />,
+  // },
+  // {
+  //   path: "/onlineworkshop",
+  //   element: <OnlineWorkshop />,
+  // },
+  // {
+  //   path: "/offline-workshop",
+  //   element: <Navigate to="/online-workshop" replace />,
+  // },
+  // {
+  //   path: "/offlineworkshop",
+  //   element: <Navigate to="/onlineworkshop" replace />,
+  // },
 ]);
 
 export default router;
