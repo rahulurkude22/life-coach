@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate } from "react-router-dom";
+import { createBrowserRouter } from "react-router-dom";
 import RootLayout from "./layouts/RootLayout";
 import About from "./pages/About";
 import Home from "./pages/Home";
@@ -7,7 +7,7 @@ import Certifications from "./pages/Certifications";
 import Moments from "./pages/Moments";
 import CorporateClients from "./pages/CorporateClients";
 
-import OnlineWorkshops from "./pages/OnlineWorkshops";
+// import OnlineWorkshops from "./pages/OnlineWorkshops";
 // import OnlineWorkshop from "./pages/OnlineWorkshop";
 
 const router = createBrowserRouter([
@@ -23,14 +23,14 @@ const router = createBrowserRouter([
         path: "/about",
         element: <About />,
       },
-      {
-        path: "/online-workshops",
-        element: <OnlineWorkshops />,
-      },
-      {
-        path: "/offline-events",
-        element: <Navigate to="/online-workshops" replace />,
-      },
+      // {
+      //   path: "/online-workshops",
+      //   element: <OnlineWorkshops />,
+      // },
+      // {
+      //   path: "/offline-events",
+      //   element: <Navigate to="/online-workshops" replace />,
+      // },
       {
         path: "/praise",
         element: <Praise />,

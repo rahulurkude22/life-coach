@@ -119,14 +119,14 @@ function Header() {
                                   </a>
                                 </li>
 
-                                <li
+                                {/* <li
                                   className="menu-item menu-item-type-post_type menu-item-object-page oe-glass-tab-li"
                                 >
                                   <a href="/online-workshops" className="menu-link oe-glass-tab">
                                     <span className="oe-pulse-dot-sm" />
                                     <span className="menu-text">Online Workshops</span>
                                   </a>
-                                </li>
+                                </li> */}
 
                                 <li
                                   id="menu-item-120577"
@@ -521,12 +521,12 @@ function Header() {
                                     </a>
                                   </li>
 
-                                   <li className="menu-item menu-item-type-post_type menu-item-object-page oe-glass-tab-li">
+                                   {/* <li className="menu-item menu-item-type-post_type menu-item-object-page oe-glass-tab-li">
                                      <a href="/online-workshops" className="menu-link oe-glass-tab">
                                        <span className="oe-pulse-dot-sm" />
                                        <span className="menu-text">Online Workshops</span>
                                      </a>
-                                   </li>
+                                   </li> */}
 
                                   <li className="menu-border menu-item menu-item-type-post_type menu-item-object-page menu-item-120577">
                                     <a
@@ -1021,12 +1021,12 @@ function Header() {
                     <span className="m-menu-text">About</span>
                   </a>
                 </li>
-                <li className="m-menu-item oe-glass-tab-li">
+                {/* <li className="m-menu-item oe-glass-tab-li">
                   <a href="/online-workshops" className="m-menu-link oe-glass-tab">
                     <span className="oe-pulse-dot-sm" />
                     <span className="m-menu-text">Online Workshops</span>
                   </a>
-                </li>
+                </li> */}
 
                 <li className="m-menu-item m-menu-border">
                   <a
